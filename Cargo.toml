@@ -8,6 +8,6 @@ description = "A simple text to emoji converter"
 repository = "https://github.com/conbopk/text-to-emoji"
 readme = "README.md"
 keywords = ["emoji", "text", "convert", "rust"]
-categories = [""]
+categories = ["text-processing"]
 
 [dependencies]
