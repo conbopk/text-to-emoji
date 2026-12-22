@@ -1,0 +1,14 @@
+[package]
+name = "text_to_emoji_fast"
+version = "0.1.0"
+edition = "2024"
+authors = ["Thanh Nguyen nguyennhuthanh0104@gmail.com"]
+license = "MIT"
+description = "A simple text to emoji converter"
+repository = ""
+homepage = ""
+readme = "README.md"
+keywords = ["emoji", "text", "convert", "rust"]
+categories = [""]
+
+[dependencies]
