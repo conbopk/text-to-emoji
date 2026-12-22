@@ -8,7 +8,7 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-text_to_emoji = "0.1.0"
+text_to_emoji_fast = "0.1.0"
 ```
 
 ### Example
